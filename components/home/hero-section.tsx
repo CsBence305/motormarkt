@@ -19,14 +19,14 @@ export function HeroSection() {
             variant="outline"
             className="mb-4 gap-2 rounded-full border-white/15 bg-white/10 px-3 py-1.5 text-xs font-bold tracking-wide text-sand"
           >
-            <span className="size-2 rounded-full bg-light-yellow" />
-            2 300+ ellenőrzött jármű
+            <span className="size-2 rounded-full bg-light-yellow" />2 300+
+            ellenőrzött jármű
           </Badge>
 
           <h1 className="font-display text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
             Ne csak autót keress.
             <br />
-            <span className="text-sand">Találj magadra valót.</span>
+            <span className="text-sand">Találd meg a neked megfelelőt.</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-base leading-7 text-white/70 sm:text-lg">

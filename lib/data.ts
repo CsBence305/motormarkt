@@ -10,9 +10,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-/* ------------------------------------------------------------------ */
-/* Típusok                                                             */
-/* ------------------------------------------------------------------ */
+/* Típusok */
 
 export type NavLink = { label: string; href: string };
 
@@ -42,10 +40,7 @@ export type Feature = {
   iconClassName: string;
 };
 
-/* ------------------------------------------------------------------ */
-/* Navigáció                                                           */
-/* ------------------------------------------------------------------ */
-
+/* Navigáció */
 export const navLinks: NavLink[] = [
   { label: "Járművek", href: "/#hirdetesek" },
   { label: "Márkák", href: "/#markak" },
@@ -53,10 +48,8 @@ export const navLinks: NavLink[] = [
   { label: "Kapcsolat", href: "/#kapcsolat" },
 ];
 
-/* ------------------------------------------------------------------ */
-/* Kereső szűrők                                                       */
+/* Kereső szűrők */
 /* A "any" érték = nincs szűrés (Radix Select nem enged üres értéket). */
-/* ------------------------------------------------------------------ */
 
 export const ANY = "any";
 
@@ -105,9 +98,7 @@ export const bodyOptions: Option[] = [
   { value: "ferdehatu", label: "Ferdehátú" },
 ];
 
-/* ------------------------------------------------------------------ */
-/* Kiemelt hirdetések                                                  */
-/* ------------------------------------------------------------------ */
+/* Kiemelt hirdetések */
 
 export const featuredListings: Listing[] = [
   {
@@ -164,10 +155,7 @@ export const featuredListings: Listing[] = [
   },
 ];
 
-/* ------------------------------------------------------------------ */
-/* Márkák és kategóriák                                                */
-/* ------------------------------------------------------------------ */
-
+/* Márkák és kategóriák */
 export const popularBrands: NavLink[] = [
   { label: "BMW", href: "/jarmuvek?marka=bmw" },
   { label: "Toyota", href: "/jarmuvek?marka=toyota" },
@@ -184,10 +172,7 @@ export const categories: Category[] = [
   { label: "Prémium", href: "/jarmuvek?tipus=premium", icon: Gem },
 ];
 
-/* ------------------------------------------------------------------ */
-/* Miért mi?                                                           */
-/* ------------------------------------------------------------------ */
-
+/* Miért mi? */
 export const features: Feature[] = [
   {
     title: "Átlátható előélet",
@@ -212,17 +197,13 @@ export const features: Feature[] = [
   },
   {
     title: "Személyes támogatás",
-    description:
-      "Kérdésed van? Szakértő kollégánk segít a következő lépésben.",
+    description: "Kérdésed van? Szakértő kollégánk segít a következő lépésben.",
     icon: Headset,
     iconClassName: "bg-ink text-white",
   },
 ];
 
-/* ------------------------------------------------------------------ */
-/* Lábléc                                                              */
-/* ------------------------------------------------------------------ */
-
+/* Lábléc */
 export const footerColumns: { title: string; links: NavLink[] }[] = [
   {
     title: "Felfedezés",

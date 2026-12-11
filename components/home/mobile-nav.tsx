@@ -15,10 +15,6 @@ import {
 } from "@/components/ui/sheet";
 import { navLinks } from "@/lib/data";
 
-/**
- * Vezérelt (open/onOpenChange) Sheet, asChild / render nélkül,
- * így Base UI-os és Radix-os shadcn-nel is működik.
- */
 export function MobileNav() {
   const [open, setOpen] = useState(false);
 
@@ -26,13 +22,13 @@ export function MobileNav() {
     <>
       <Button
         type="button"
-        variant="outline"
+        variant="ghost"
         size="icon"
         aria-label="Menü megnyitása"
         aria-expanded={open}
         aria-controls="mobile-menu"
         onClick={() => setOpen(true)}
-        className="focus-ring size-11 border-ink/15 bg-transparent lg:hidden"
+        className="focus-ring size-11 bg-transparent lg:hidden"
       >
         <Menu className="size-6" />
       </Button>
