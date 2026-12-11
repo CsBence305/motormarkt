@@ -16,7 +16,7 @@ export type NavLink = { label: string; href: string };
 
 export type Option = { value: string; label: string };
 
-export type BadgeTone = "light" | "sand" | "navy";
+export type BadgeTone = "light" | "pale" | "violet";
 
 export type Listing = {
   id: string;
@@ -125,7 +125,7 @@ export const featuredListings: Listing[] = [
     location: "Győr",
     image:
       "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=900&q=80",
-    badge: { label: "Új ajánlat", tone: "sand" },
+    badge: { label: "Új ajánlat", tone: "pale" },
   },
   {
     id: "chevrolet-camaro",
@@ -138,7 +138,7 @@ export const featuredListings: Listing[] = [
     location: "Debrecen",
     image:
       "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80",
-    badge: { label: "V8 Benzin", tone: "navy" },
+    badge: { label: "V8 Benzin", tone: "violet" },
   },
   {
     id: "mercedes-benz-c-200",
@@ -179,21 +179,21 @@ export const features: Feature[] = [
     description:
       "A fontos műszaki és állapotinformációk egy helyen, könnyen érthetően.",
     icon: ShieldCheck,
-    iconClassName: "bg-navy/10 text-navy",
+    iconClassName: "bg-violet-blue/10 text-violet-blue",
   },
   {
     title: "Egyszerű foglalás",
     description:
       "Válassz időpontot tesztvezetéshez néhány lépésben, telefonálás nélkül.",
     icon: CalendarCheck,
-    iconClassName: "bg-light-yellow/10 text-light-yellow",
+    iconClassName: "bg-pale-kings-blue/30 text-violet-blue",
   },
   {
     title: "Valós fotók",
     description:
       "Részletes galériák, hogy már az első találkozás előtt tudd, mire számíthatsz.",
     icon: Camera,
-    iconClassName: "bg-sand text-ink",
+    iconClassName: "bg-pale-kings-blue text-violet-blue",
   },
   {
     title: "Személyes támogatás",

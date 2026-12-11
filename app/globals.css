@@ -3,26 +3,17 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* ------------------------------------------------------------------ */
-/* Márkaszínek – ha a régi tailwind configodban más értékek voltak,   */
-/* írd át őket itt. Minden más (shadcn is) ezekre hivatkozik.          */
-/* ------------------------------------------------------------------ */
 @theme {
-  --color-ink: #14161f;
-  --color-mist: #f4f4f1;
-  --color-navy: #1f3a8a;
-  --color-darker-navy: #162b66;
-  --color-sand: #eadfc8;
-  --color-light-yellow: #d9902b;
+  --color-pale-kings-blue: #8eb5cc; /* világoskék */
+  --color-violet-blue: #2f264d; /* sötét kékeslila */
+  --color-ink: #111111;
+  --color-mist: #f5f5f4;
 
-  --shadow-card: 0 1px 2px rgb(20 22 31 / 0.06),
-    0 8px 24px -12px rgb(20 22 31 / 0.18);
-  --shadow-lift: 0 24px 60px -20px rgb(20 22 31 / 0.35);
+  --shadow-card: 0 1px 2px rgb(17 17 17 / 0.06),
+    0 8px 24px -12px rgb(17 17 17 / 0.18);
+  --shadow-lift: 0 24px 60px -20px rgb(17 17 17 / 0.35);
 }
 
-/* ------------------------------------------------------------------ */
-/* shadcn/ui tokenek → márkaszínek                                     */
-/* ------------------------------------------------------------------ */
 :root {
   --radius: 0.5rem;
 
@@ -32,18 +23,18 @@
   --card-foreground: var(--color-ink);
   --popover: #ffffff;
   --popover-foreground: var(--color-ink);
-  --primary: var(--color-navy);
+  --primary: var(--color-violet-blue);
   --primary-foreground: #ffffff;
-  --secondary: var(--color-sand);
-  --secondary-foreground: var(--color-ink);
+  --secondary: var(--color-pale-kings-blue);
+  --secondary-foreground: var(--color-violet-blue);
   --muted: var(--color-mist);
-  --muted-foreground: rgb(20 22 31 / 0.6);
+  --muted-foreground: rgb(17 17 17 / 0.6);
   --accent: var(--color-mist);
   --accent-foreground: var(--color-ink);
   --destructive: #dc2626;
-  --border: rgb(20 22 31 / 0.12);
-  --input: rgb(20 22 31 / 0.15);
-  --ring: var(--color-navy);
+  --border: rgb(17 17 17 / 0.12);
+  --input: rgb(17 17 17 / 0.15);
+  --ring: var(--color-violet-blue);
 }
 
 @theme inline {
@@ -75,20 +66,22 @@
   --color-ring: var(--ring);
 }
 
-/* ------------------------------------------------------------------ */
-/* Egyedi utility-k az eredeti oldalból                                */
-/* ------------------------------------------------------------------ */
+
 @utility focus-ring {
   &:focus-visible {
-    outline: 3px solid var(--color-light-yellow);
+    outline: 3px solid var(--focus-color, var(--color-violet-blue));
     outline-offset: 2px;
   }
 }
 
+@utility focus-on-dark {
+  --focus-color: var(--color-pale-kings-blue);
+}
+
 @utility hero-glow {
   background:
-    radial-gradient(60% 70% at 85% 10%, rgb(31 58 138 / 0.55), transparent 70%),
-    radial-gradient(40% 50% at 10% 100%, rgb(217 144 43 / 0.18), transparent 70%);
+    radial-gradient(60% 70% at 85% 10%, rgb(142 181 204 / 0.28), transparent 70%),
+    radial-gradient(40% 50% at 10% 100%, rgb(255 255 255 / 0.06), transparent 70%);
 }
 
 @utility hero-noise {
@@ -102,7 +95,7 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5rem; /* sticky header miatt */
+    scroll-padding-top: 5rem;
   }
 
   body {

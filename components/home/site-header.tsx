@@ -20,7 +20,7 @@ export function SiteHeader() {
             <Link
               key={link.href}
               href={link.href}
-              className="focus-ring rounded-md text-ink/70 transition hover:text-navy"
+              className="focus-ring rounded-md text-ink/70 transition hover:text-violet-blue"
             >
               {link.label}
             </Link>
@@ -35,7 +35,7 @@ export function SiteHeader() {
             >
               Belépés
             </Button>
-            <Button className="focus-ring bg-ink font-bold text-white hover:bg-navy">
+            <Button className="focus-ring bg-ink font-bold text-white hover:bg-violet-blue">
               Fiók létrehozása
             </Button>
           </div>

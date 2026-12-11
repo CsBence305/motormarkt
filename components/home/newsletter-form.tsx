@@ -12,7 +12,6 @@ export function NewsletterForm() {
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    // TODO: küldd el a saját API-dnak vagy egy Server Actionnek.
     setSubmitted(true);
     setEmail("");
   }
@@ -41,7 +40,7 @@ export function NewsletterForm() {
         </Button>
       </form>
 
-      <p aria-live="polite" className="mt-3 min-h-5 text-sm text-sand">
+      <p aria-live="polite" className="mt-3 min-h-5 text-sm text-pale-kings-blue">
         {submitted && "Köszönjük! Hamarosan jelentkezünk az első válogatással."}
       </p>
     </div>

@@ -47,7 +47,6 @@ const emptyFilters: Filters = {
   body: "",
 };
 
-/** Ide navigál a keresés – állítsd a saját találati oldaladra. */
 const RESULTS_PATH = "/jarmuvek";
 
 export function SearchForm() {
@@ -78,7 +77,6 @@ export function SearchForm() {
     setFilters((prev) => ({ ...prev, gearbox: "", mileage: "", body: "" }));
   }
 
-  /** Váltó / futásteljesítmény / karosszéria – asztalin és a mobil drawerben is. */
   function advancedFields(idPrefix: string) {
     return (
       <>
@@ -121,14 +119,13 @@ export function SearchForm() {
           Találd meg a következő autódat
         </p>
 
-        {/* Mobil szűrők – vezérelt Drawer, asChild nélkül */}
         <Button
           type="button"
           variant="secondary"
           aria-expanded={drawerOpen}
           aria-controls="filter-drawer"
           onClick={() => setDrawerOpen(true)}
-          className="focus-ring gap-2 bg-mist font-bold hover:bg-sand md:hidden"
+          className="focus-ring gap-2 bg-mist font-bold hover:bg-pale-kings-blue/40 md:hidden"
         >
           <SlidersHorizontal className="size-4" />
           Szűrők
@@ -173,7 +170,6 @@ export function SearchForm() {
         </Drawer>
       </div>
 
-      {/* Fő mezők */}
       <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-[1.25fr_1fr_.8fr_.9fr_auto]">
         <div>
           <Label htmlFor="search-q" className="sr-only">
@@ -223,13 +219,12 @@ export function SearchForm() {
 
         <Button
           type="submit"
-          className="focus-ring h-12 px-6 text-sm font-extrabold hover:bg-darker-navy md:col-span-2 lg:col-span-1"
+          className="focus-ring h-12 px-6 text-sm font-extrabold hover:bg-violet-blue/90 md:col-span-2 lg:col-span-1"
         >
           Keresés <ArrowRight aria-hidden="true" className="size-4" />
         </Button>
       </div>
 
-      {/* Asztali „További szűrők” */}
       <div className="mt-4 hidden border-t border-ink/10 pt-4 md:block">
         <div className="flex items-center gap-5 text-sm font-semibold text-ink/65">
           <span>További szűrők:</span>
@@ -240,7 +235,7 @@ export function SearchForm() {
               aria-expanded={showMore}
               aria-controls="advanced-filters"
               onClick={() => setShowMore((v) => !v)}
-              className="focus-ring rounded hover:text-navy"
+              className="focus-ring rounded hover:text-violet-blue"
             >
               {label}
             </button>

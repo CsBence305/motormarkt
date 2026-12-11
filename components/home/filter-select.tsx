@@ -14,7 +14,6 @@ import { cn } from "@/lib/utils";
 type FilterSelectProps = {
   id: string;
   label: string;
-  /** Ami üres állapotban látszik (alapból a label). */
   placeholder?: string;
   options: Option[];
   value: string;
@@ -33,8 +32,6 @@ export function FilterSelect({
   hideLabel = false,
   className,
 }: FilterSelectProps) {
-  // A megjelenő szöveget mi számoljuk ki: a Base UI magától a nyers
-  // értéket ("benzin") mutatná a címke ("Benzin") helyett.
   const selectedLabel = options.find((o) => o.value === value)?.label;
 
   return (
@@ -47,7 +44,6 @@ export function FilterSelect({
       </Label>
       <Select
         value={value}
-        // Base UI null-t is küldhet, Radix mindig stringet.
         onValueChange={(next) => onValueChange(next ?? "")}
       >
         <SelectTrigger
@@ -60,7 +56,6 @@ export function FilterSelect({
             </span>
           </SelectValue>
         </SelectTrigger>
-        {/* Ugyanaz a lekerekítés, mint a mezőn (rounded-md) */}
         <SelectContent className="rounded-md">
           {options.map((option) => (
             <SelectItem

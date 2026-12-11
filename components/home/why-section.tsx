@@ -23,7 +23,7 @@ export function WhySection() {
           </p>
           <Link
             href="/#kapcsolat"
-            className="focus-ring mt-7 inline-flex rounded-md bg-white px-5 py-3 text-sm font-extrabold text-light-yellow transition hover:bg-light-yellow hover:text-white"
+            className="focus-ring mt-7 inline-flex rounded-md bg-white px-5 py-3 text-sm font-extrabold text-violet-blue transition hover:bg-violet-blue hover:text-white"
           >
             Kérj segítséget a választáshoz
           </Link>

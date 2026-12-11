@@ -75,7 +75,7 @@ export default function Interactions() {
         const active = target.getAttribute('aria-pressed') === 'true';
         target.setAttribute('aria-pressed', String(!active));
         target.textContent = active ? '♡' : '♥';
-        target.classList.toggle('text-light-yellow', !active);
+        target.classList.toggle('text-pale-kings-blue', !active);
       });
     });
 

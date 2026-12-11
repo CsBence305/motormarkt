@@ -14,14 +14,14 @@ export function BrowseSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Gyors indítás"
-          eyebrowClassName="text-light-yellow"
+          eyebrowClassName="text-violet-blue"
           title="Kezdd azzal, ami közel áll hozzád"
           className="max-w-2xl"
         />
 
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {/* Márkák */}
-          <div className="rounded-md bg-sand p-6 sm:p-8">
+          <div className="rounded-md bg-pale-kings-blue p-6 sm:p-8">
             <h3 className="font-display text-xl font-extrabold">
               Népszerű márkák
             </h3>
@@ -43,7 +43,7 @@ export function BrowseSection() {
           </div>
 
           {/* Kategóriák */}
-          <div className="rounded-md bg-ink p-6 text-white sm:p-8">
+          <div className="rounded-md bg-ink focus-on-dark p-6 text-white sm:p-8">
             <h3 className="font-display text-xl font-extrabold">
               Milyen autót keresel?
             </h3>
@@ -52,7 +52,7 @@ export function BrowseSection() {
                 <Link
                   key={href}
                   href={href}
-                  className="focus-ring rounded-md border border-white/15 p-4 transition hover:border-navy hover:bg-white/10"
+                  className="focus-ring rounded-md border border-white/15 p-4 transition hover:border-pale-kings-blue hover:bg-white/10"
                 >
                   <Icon aria-hidden="true" className="size-6" />
                   <span className="mt-2 block text-sm font-bold">{label}</span>

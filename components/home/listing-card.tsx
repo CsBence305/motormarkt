@@ -11,8 +11,8 @@ import { FavoriteButton } from "./favorite-button";
 
 const badgeToneClass: Record<BadgeTone, string> = {
   light: "bg-white/95 text-ink",
-  sand: "bg-sand text-ink",
-  navy: "bg-navy text-white",
+  pale: "bg-pale-kings-blue text-violet-blue",
+  violet: "bg-violet-blue text-white",
 };
 
 export function ListingCard({ listing }: { listing: Listing }) {
@@ -41,7 +41,7 @@ export function ListingCard({ listing }: { listing: Listing }) {
       </div>
 
       <CardContent className="p-5">
-        <p className="text-xs font-bold uppercase tracking-wider text-navy">
+        <p className="text-xs font-bold uppercase tracking-wider text-violet-blue">
           {listing.category}
         </p>
         <h3 className="mt-2 font-display text-lg font-extrabold">

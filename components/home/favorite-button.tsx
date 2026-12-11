@@ -12,7 +12,6 @@ type FavoriteButtonProps = {
 };
 
 export function FavoriteButton({ name, className }: FavoriteButtonProps) {
-  // TODO: kösd be a saját kedvencek-logikádba (API / localStorage).
   const [isFavorite, setIsFavorite] = useState(false);
 
   return (
@@ -24,8 +23,8 @@ export function FavoriteButton({ name, className }: FavoriteButtonProps) {
       aria-pressed={isFavorite}
       onClick={() => setIsFavorite((v) => !v)}
       className={cn(
-        "focus-ring size-9 rounded-full bg-ink/65 text-white backdrop-blur transition hover:bg-light-yellow hover:text-white",
-        isFavorite && "bg-light-yellow",
+        "focus-ring size-9 rounded-full bg-ink/65 text-white backdrop-blur transition hover:bg-violet-blue hover:text-white",
+        isFavorite && "bg-violet-blue",
         className,
       )}
     >

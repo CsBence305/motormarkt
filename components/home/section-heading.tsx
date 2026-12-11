@@ -11,7 +11,7 @@ type SectionHeadingProps = {
 export function SectionHeading({
   eyebrow,
   title,
-  eyebrowClassName = "text-navy",
+  eyebrowClassName = "text-violet-blue",
   className,
   children,
 }: SectionHeadingProps) {

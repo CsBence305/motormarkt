@@ -9,7 +9,7 @@ export function Logo() {
     >
       <span
         aria-hidden="true"
-        className="grid size-9 place-items-center rounded-md bg-navy text-white"
+        className="grid size-9 place-items-center rounded-md bg-violet-blue text-white"
       >
         <svg
           viewBox="0 0 24 24"
@@ -22,7 +22,7 @@ export function Logo() {
           />
         </svg>
       </span>
-      <span className="text-navy">MotorMarkt</span>
+      <span className="text-violet-blue">MotorMarkt</span>
     </Link>
   );
 }

@@ -16,7 +16,7 @@ export function FeaturedListings() {
         <SectionHeading eyebrow="Friss kínálat" title="Kiemelt hirdetések" />
         <Link
           href="/jarmuvek"
-          className="focus-ring inline-flex items-center gap-2 rounded-md text-lg font-extrabold text-navy transition hover:text-darker-navy"
+          className="focus-ring inline-flex items-center gap-2 rounded-md text-lg font-extrabold text-violet-blue transition hover:text-ink"
         >
           Összes jármű <ArrowRight aria-hidden="true" className="size-5" />
         </Link>
