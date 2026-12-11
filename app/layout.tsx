@@ -1,24 +1,39 @@
-import type { Metadata } from 'next';
-import './globals.css';
-import { Inter } from "next/font/google";
-import { cn } from "@/lib/utils";
+import type { Metadata } from "next";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 
-const inter = Inter({subsets:['latin'],variable:'--font-sans'});
+import { SiteFooter } from "@/components/home/site-footer";
+import { SiteHeader } from "@/components/home/site-header";
+import { SkipLink } from "@/components/home/skip-link";
+
+import "./globals.css";
+
+const inter = Inter({
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-inter",
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-jakarta",
+});
 
 export const metadata: Metadata = {
-  title: 'MotorMarkt – Találd meg a következő autódat',
-  description: 'MotorMarkt – átlátható használt autó kereső és kereskedői platform.',
+  title: "MotorMarkt – Találj magadra való autót",
+  description:
+    "Átlátható műszaki adatok, valós fotók és egyszerű tesztvezetés-foglalás egy helyen.",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="hu" className={cn("font-sans", inter.variable)}>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-      </head>
-      <body>{children}</body>
+    <html lang="hu" className={`${inter.variable} ${jakarta.variable}`}>
+      <body>
+        <SkipLink />
+        <SiteHeader />
+        <main id="tartalom">{children}</main>
+        <SiteFooter />
+      </body>
     </html>
   );
 }
